@@ -1,0 +1,23 @@
+#info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    max-width: 300px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: 'Arial', sans-serif;
+    pointer-events: none;
+}
+
+#info h2 {
+    margin-top: 0;
+    color: #4CAF50;
+    font-size: 1.5em;
+}
+
+#info p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
